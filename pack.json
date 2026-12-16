@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "id": "beret-pony",
-  "name": "贝雷小马",
+  "id": "machikane-tannhauser",
+  "name": "待兼唐怀瑟",
   "author": "BeyondZC",
   "license": "CC BY-NC-SA 4.0",
-  "source": "https://github.com/BeyondZC/beret-pony",
+  "source": "https://github.com/BeyondZC/machikane-tannhauser",
   "pixelArt": false,
   "scale": 1,
   "canvas": {"w": 144, "h": 144},
