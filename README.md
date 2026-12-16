@@ -2,13 +2,13 @@
 
 英文名：Machikane Tannhauser。一只戴蓝色贝雷帽的小马女孩，待在对话框里陪你。画布 144×144，待机动画 40 帧循环。
 
-![贝雷小马预览](preview.gif)
+![待兼唐怀瑟预览](preview.gif)
 
 ## 安装
 
 1. 打开 [Releases](https://github.com/BeyondZC/machikane-tannhauser/releases/latest)，下载 `machikane-tannhauser.zip`。
 2. 在 dsh-go 里进入 **设置 → 宠物 → 导入**，选择刚下载的 zip。
-3. 在宠物列表里选择「贝雷小马」，按需调整大小。
+3. 在宠物列表里选择「待兼唐怀瑟」，按需调整大小。
 
 > 也可以手动把本仓库的 `pack.json` 和 `idle.png` 压成一个 zip（两个文件放在压缩包根目录）。
 
@@ -28,4 +28,4 @@
 
 ## 授权
 
-[CC BY-NC-SA 4.0](LICENSE)：署名、非商业性使用、相同方式共享。
+[LicenseRef-Author-Permission](LICENSE)：作者授权，未附带标准开放许可。原作角色版权归 Cygames 等原权利方所有。
