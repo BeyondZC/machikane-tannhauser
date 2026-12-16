@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "beret-pony",
+  "name": "贝雷小马",
+  "author": "BeyondZC",
+  "license": "CC BY-NC-SA 4.0",
+  "source": "https://github.com/BeyondZC/beret-pony",
+  "pixelArt": false,
+  "scale": 1,
+  "canvas": {"w": 144, "h": 144},
+  "anchor": {"x": 70, "baseline": 136},
+  "contentBox": {"x": 28, "y": 0, "w": 88, "h": 144},
+  "hitBoxes": {
+    "default": {"x": 29, "y": 5, "w": 86, "h": 136},
+    "wide": {"x": 29, "y": 5, "w": 86, "h": 136},
+    "sleeping": {"x": 29, "y": 5, "w": 86, "h": 136},
+    "byAnim": {},
+    "wideAnims": [],
+    "sleepingAnims": []
+  },
+  "animations": {
+    "idle": {
+      "sheet": "idle.png",
+      "frameW": 88,
+      "frameH": 144,
+      "cols": 40,
+      "box": {"x": 28, "y": 0, "w": 88, "h": 144},
+      "loop": true,
+      "ms": 1200,
+      "frames": [{"i": 0, "ms": 30}, {"i": 1, "ms": 30}, {"i": 2, "ms": 30}, {"i": 3, "ms": 30}, {"i": 4, "ms": 30}, {"i": 5, "ms": 30}, {"i": 6, "ms": 30}, {"i": 7, "ms": 30}, {"i": 8, "ms": 30}, {"i": 9, "ms": 30}, {"i": 10, "ms": 30}, {"i": 11, "ms": 30}, {"i": 12, "ms": 30}, {"i": 13, "ms": 30}, {"i": 14, "ms": 30}, {"i": 15, "ms": 30}, {"i": 16, "ms": 30}, {"i": 17, "ms": 30}, {"i": 18, "ms": 30}, {"i": 19, "ms": 30}, {"i": 20, "ms": 30}, {"i": 21, "ms": 30}, {"i": 22, "ms": 30}, {"i": 23, "ms": 30}, {"i": 24, "ms": 30}, {"i": 25, "ms": 30}, {"i": 26, "ms": 30}, {"i": 27, "ms": 30}, {"i": 28, "ms": 30}, {"i": 29, "ms": 30}, {"i": 30, "ms": 30}, {"i": 31, "ms": 30}, {"i": 32, "ms": 30}, {"i": 33, "ms": 30}, {"i": 34, "ms": 30}, {"i": 35, "ms": 30}, {"i": 36, "ms": 30}, {"i": 37, "ms": 30}, {"i": 38, "ms": 30}, {"i": 39, "ms": 30}]
+    }
+  },
+  "idlePool": {"everyMs": {"mean": 120000, "min": 45000, "max": 300000}, "anims": []},
+  "states": {"idle": ["idle"]},
+  "bonus": {},
+  "tiers": {},
+  "timings": {},
+  "reactions": {},
+  "sleep": {"afterMs": 60000}
+}
